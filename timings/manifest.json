@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "release": "2026.12.local",
+  "alignmentEngine": "Iam-Muslim/QuranReciteToText (zipformer_p_arabic_v3.int8.onnx, No-Profit License)",
+  "coordinates": "hafs-kufi",
+  "recitations": [
+    {
+      "recitationId": 318,
+      "file": "318.json",
+      "rawiKey": "R2_2",
+      "riwaya": "قنبل عن ابن كثير",
+      "reciter": "محمد عبدالحكيم سعيد العبدالله",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        1,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 114,
+      "bytes": 2134151,
+      "avgScore": 0.9999,
+      "audioUrlTemplate": "https://cdn.mp3quran.net/audio/muhammad-abdullah/r3/{surah3}.mp3"
+    },
+    {
+      "recitationId": 320,
+      "file": "320.json",
+      "rawiKey": "R4_1",
+      "riwaya": "هشام عن ابن عامر",
+      "reciter": "مفتاح السلطني",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        1,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 114,
+      "bytes": 2133207,
+      "avgScore": 0.9999,
+      "audioUrlTemplate": "https://cdn.mp3quran.net/audio/muftah-saltani/r6/{surah3}.mp3"
+    },
+    {
+      "recitationId": 164,
+      "file": "164.json",
+      "rawiKey": "R4_2",
+      "riwaya": "ابن ذكوان عن ابن عامر",
+      "reciter": "مفتاح السلطني",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        1,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 114,
+      "bytes": 2135266,
+      "avgScore": 0.9999,
+      "audioUrlTemplate": "https://cdn.mp3quran.net/audio/muftah-saltani/r5/{surah3}.mp3"
+    },
+    {
+      "recitationId": 62,
+      "file": "62.json",
+      "rawiKey": "R6_1",
+      "riwaya": "خلف عن حمزة",
+      "reciter": "عبدالرشيد صوفي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        1,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 114,
+      "bytes": 2133116,
+      "avgScore": 0.9999,
+      "audioUrlTemplate": "https://cdn.mp3quran.net/audio/abdulrasheed-sufi/r1/{surah3}.mp3"
+    },
+    {
+      "recitationId": 326,
+      "file": "326.json",
+      "rawiKey": "R7_2",
+      "riwaya": "الدوري عن الكسائي",
+      "reciter": "عبدالرشيد صوفي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        1,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 114,
+      "bytes": 2137465,
+      "avgScore": 1.0,
+      "audioUrlTemplate": "https://cdn.mp3quran.net/audio/abdulrasheed-sufi/r7/{surah3}.mp3"
+    },
+    {
+      "recitationId": 9001,
+      "file": "9001.json",
+      "rawiKey": "R7_1",
+      "riwaya": "أبو الحارث عن الكسائي",
+      "reciter": "عبدالرشيد صوفي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        1,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 114,
+      "bytes": 2136272,
+      "avgScore": 0.9999,
+      "audioUrlTemplate": "https://download.quranicaudio.com/quran/abdurrashid_sufi_abi_al7arith/{surah3}.mp3"
+    },
+    {
+      "recitationId": 92,
+      "file": "92.json",
+      "rawiKey": "Q9",
+      "riwaya": "قراءة يعقوب (رويس وروح)",
+      "reciter": "ياسر المزروعي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        1,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 114,
+      "bytes": 2201614,
+      "avgScore": 0.9999,
+      "audioUrlTemplate": "https://cdn.mp3quran.net/audio/yasser-mazrouei/r1/{surah3}.mp3"
+    },
+    {
+      "recitationId": 9002,
+      "file": "9002.json",
+      "rawiKey": "R6_2",
+      "riwaya": "خلاد عن حمزة",
+      "reciter": "أحمد عيسى المعصراوي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        51,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 64,
+      "bytes": 282315,
+      "avgScore": 1.0,
+      "audioUrlTemplate": "https://archive.org/download/a7mad--3esa-alma3srawy-----mp3------quran---by--____--reeding-of--khallad---an/{surah3}.mp3"
+    },
+    {
+      "recitationId": 9003,
+      "file": "9003.json",
+      "rawiKey": "R8_1",
+      "riwaya": "ابن وردان عن أبي جعفر",
+      "reciter": "أحمد عيسى المعصراوي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        51,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 64,
+      "bytes": 280679,
+      "avgScore": 1.0,
+      "audioUrlTemplate": "https://archive.org/download/Al_Masarawy-5_uP_bY_mUSLEm/{surah3}.mp3"
+    },
+    {
+      "recitationId": 9004,
+      "file": "9004.json",
+      "rawiKey": "R8_2",
+      "riwaya": "ابن جماز عن أبي جعفر",
+      "reciter": "أحمد عيسى المعصراوي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        51,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 64,
+      "bytes": 280601,
+      "avgScore": 1.0,
+      "audioUrlTemplate": "https://archive.org/download/Al_Masarawy-4_uP_bY_mUSLEm/{surah3}.mp3"
+    },
+    {
+      "recitationId": 9005,
+      "file": "9005.json",
+      "rawiKey": "R9_1",
+      "riwaya": "رويس عن يعقوب",
+      "reciter": "أحمد عيسى المعصراوي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        51,
+        114
+      ],
+      "excludedSurahs": [
+        63,
+        67,
+        76
+      ],
+      "surahsDone": 61,
+      "bytes": 248315,
+      "avgScore": 1.0,
+      "audioUrlTemplate": "https://archive.org/download/Al_Masarawy-15_uP_bY_mUSLEm/{surah3}.mp3"
+    },
+    {
+      "recitationId": 9006,
+      "file": "9006.json",
+      "rawiKey": "R9_2",
+      "riwaya": "روح عن يعقوب",
+      "reciter": "أحمد عيسى المعصراوي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        51,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 64,
+      "bytes": 272836,
+      "avgScore": 1.0,
+      "audioUrlTemplate": "https://archive.org/download/Al_Masarawy-14_uP_bY_mUSLEm/{surah3}.mp3"
+    },
+    {
+      "recitationId": 9007,
+      "file": "9007.json",
+      "rawiKey": "R10_1",
+      "riwaya": "إسحاق الوراق عن خلف العاشر",
+      "reciter": "أحمد عيسى المعصراوي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        51,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 64,
+      "bytes": 278340,
+      "avgScore": 1.0,
+      "audioUrlTemplate": "https://archive.org/download/yolyo2014_yahoo_05724577524545457247245745724/{surah3}.mp3"
+    },
+    {
+      "recitationId": 9008,
+      "file": "9008.json",
+      "rawiKey": "R10_2",
+      "riwaya": "إدريس الحداد عن خلف العاشر",
+      "reciter": "أحمد عيسى المعصراوي",
+      "mushafEdition": "hafs",
+      "surahRange": [
+        51,
+        114
+      ],
+      "excludedSurahs": [],
+      "surahsDone": 64,
+      "bytes": 278714,
+      "avgScore": 1.0,
+      "audioUrlTemplate": "https://archive.org/download/a7mad--3esa-alma3srawy-----mp3------quran---by--____--reeding-of-edrees-an-khl/{surah3}.mp3"
+    }
+  ]
+}
